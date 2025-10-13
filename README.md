@@ -1,6 +1,7 @@
 # Qiita (Tomoki Saito)
 
-<https://qiita.com/Tomoki-Saito>
+- Qiita: <https://qiita.com/Tomoki-Saito>
+- GitHub: <https://github.com/Tomoki-Saito/qiita-tomoki-saito>
 
 ## qiita-cli
 
@@ -18,4 +19,7 @@ npx qiita publish (記事のファイルのベース名)
 
 💁 コマンドのヘルプを確認する
 npx qiita help
+
+💾 記事ファイルを Qiita と同期する
+npx qiita pull
 ```
