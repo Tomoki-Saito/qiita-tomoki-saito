@@ -1,0 +1,15 @@
+{
+  "name": "qiita-tomoki-saito",
+  "version": "1.0.0",
+  "description": "<https://qiita.com/Tomoki-Saito>",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@qiita/qiita-cli": "^1.6.2"
+  }
+}
